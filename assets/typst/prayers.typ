@@ -52,7 +52,7 @@
 #let scx(s) = text(tracking: 0.05em, smallcaps(s))
 #let nm(s) = emph(s)
 #let speaker(s) = text(fill: red, tracking: 0.06em, smallcaps(s))
-#let gl(s) = underline(stroke: (paint: soft, thickness: 0.5pt, dash: "dotted"), offset: 0.22em, s)
+#let gl(s) = s
 #let lk(s) = text(fill: red, s)
 #let leaf() = box(
   height: 0.9em,
