@@ -3,6 +3,9 @@ name = "prayers"
 version = "0.1.0"
 edition = "2024"
 description = "An Orthodox prayer book for the terminal, typeset like the printed books."
+license = "MIT"
+repository = "https://github.com/mdws-org/prayers"
+homepage = "https://orthodoxprayers.net"
 publish = false
 
 [dependencies]

@@ -4,6 +4,14 @@ The Orthodox prayer book of https://orthodoxprayers.net in the terminal.
 
 In a terminal that can show images (Ghostty, Kitty, WezTerm, iTerm2) each screen is typeset as a picture: EB Garamond, black and red, drop caps with small-caps run-ins, the ornament bar of the day, justified and hyphenated text. Elsewhere, over a plain SSH session, and when the output goes to a pipe, the same pages are printed as text in the terminal's own font, with the rubrics in red.
 
+## Install
+
+```
+brew install mdws-org/tap/prayers
+```
+
+or, from a checkout, `cargo install --path .`
+
 ## Use
 
 ```
@@ -44,3 +52,7 @@ python3 tools/pty_check.py target/debug/prayers /tmp/pty text
 ## Texts, fonts and art
 
 See NOTICES.md.
+
+## License
+
+The code (`src/`, `tools/`, `assets/typst/prayers.typ`) is under the MIT License in `LICENSE`. It does not cover the texts, the fonts, the art or the vendored `droplet` package: those remain under the rights of the holders listed in NOTICES.md.
